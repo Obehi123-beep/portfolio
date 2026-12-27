@@ -41,7 +41,7 @@ function Navbar() {
             GitHub <ExternalLink size={14} />
           </a>
           <a 
-            href="mailto:obehibella33@gmail.com" 
+            href="mailto:obehiinnovatives@gmail.com" 
             className="p-2 hover:text-white hover:bg-slate-800 rounded-lg transition-all"
             title="Send Email"
           >
@@ -95,7 +95,7 @@ function Navbar() {
               GitHub <ExternalLink size={14} />
             </a>
             <a 
-              href="mailto:obehibella33@gmail.com" 
+              href="mailto:obehiinnovatives@gmail.com" 
               className="p-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg"
             >
               <Mail size={18} />

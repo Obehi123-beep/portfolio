@@ -27,16 +27,16 @@ function ContactSection() {
           
           {/* Email Button */}
           <a 
-            href="mailto:obehibella33@gmail.com" 
+            href="mailto:obehiinnovatives@gmail.com" 
             className="w-full sm:w-auto inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3.5 rounded-xl transition-all shadow-lg shadow-emerald-500/20"
           >
             <Mail size={18} className="mr-2" />
-            obehibella33@gmail.com
+            obehiinnovatives@gmail.com
           </a>
 
           {/* WhatsApp Button */}
           <a 
-            href="https://wa.me/2348092294328" 
+            href="https://wa.me/2348134885244" 
             target="_blank" 
             rel="noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-medium px-6 py-3.5 rounded-xl transition-all"
@@ -47,7 +47,7 @@ function ContactSection() {
 
           {/* Direct Call Button */}
           <a 
-            href="tel:+2348092294328" 
+            href="tel:+2348134885244" 
             className="w-full sm:w-auto inline-flex items-center justify-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-medium px-6 py-3.5 rounded-xl transition-all"
           >
             <Phone size={18} className="mr-2 text-emerald-400" />

@@ -36,4 +36,4 @@ Live Site: https://obehi-dev.vercel.app
 ## Contact
 
 * GitHub: https://github.com/Obehi123-beep
-* Email: obehibella33@gmail.com
+* Email: obehiinnovatives@gmail.com
