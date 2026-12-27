@@ -51,7 +51,7 @@ function ContactSection() {
             className="w-full sm:w-auto inline-flex items-center justify-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-medium px-6 py-3.5 rounded-xl transition-all"
           >
             <Phone size={18} className="mr-2 text-emerald-400" />
-            +234 809 229 4328
+            +234 813 488 5244
           </a>
 
         </div>
